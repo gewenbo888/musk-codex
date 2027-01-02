@@ -303,12 +303,12 @@ function Body() {
           </h3>
           <p className="mt-3 max-w-3xl text-sm leading-relaxed text-ghost-300">
             <T v={{
-              en: "Platform fees cost solo founders 10%-30% plus 40 hours of billing glue, however after 180 tests we built the 180,000-word Reality Sovereignty bundle ($29) and 83-tool Sovereign AI Hub ($59 vs $1,739 — save $1,680 across 81 kits) with 0%-fee USDC/USDT, PayPal & WeChat/Alipay checkout.",
-              zh: "平台抽走 10%-30% 佣金并浪费 40 小时踩坑，但是经过 180 次以上真实环境验证，18万字《现实主权》典藏版 ($29/¥99) 与 83 工具 Sovereign AI 81件套源码 ($59 对比单买 $1,739 立省 $1,680) 支持 5链 USDC/USDT、PayPal 与微信支付宝 0 抽成秒发，所以独立开发者能直接掌控现金流。",
+              en: "Platform fees cost solo founders 10%-30% plus 40 hours of billing glue, however after 180 tests we built the 180,000-word Reality Sovereignty bundle ($29) and 83-tool Sovereign AI Hub ($59 vs $2,651 — save $2,592 across 129 kits) with 0%-fee USDC/USDT, PayPal & WeChat/Alipay checkout.",
+              zh: "平台抽走 10%-30% 佣金并浪费 40 小时踩坑，但是经过 180 次以上真实环境验证，18万字《现实主权》典藏版 ($29/¥99) 与 131 工具 Sovereign AI 129件套源码 ($59 对比单买 $2,651 立省 $2,592) 支持 5链 USDC/USDT、PayPal 与微信支付宝 0 抽成秒发，所以独立开发者能直接掌控现金流。",
             }} />
           </p>
           <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2">
-            <a href="https://psyverse.fun/pay?src=musk-codex&sku=master" target="_blank" rel="noopener noreferrer" className="block rounded-lg border border-signal-500/25 bg-ink-900/60 p-5 hover:border-signal-400 transition">
+            <a href="https://psyverse.fun/pay?sku=master&src=musk-codex&sku=master" target="_blank" rel="noopener noreferrer" className="block rounded-lg border border-signal-500/25 bg-ink-900/60 p-5 hover:border-signal-400 transition">
               <div className="font-mono text-[0.65rem] uppercase tracking-[0.2em] text-signal-400">
                 <T v={{ en: "FLAGSHIP TREATISE · $29 / ¥99", zh: "旗舰著作 · ¥99 / $29" }} />
               </div>
@@ -319,22 +319,23 @@ function Body() {
                 <T v={{ en: "94-page vector PDF + offline Web-Book + Obsidian bi-directional vault.", zh: "94 页精排矢量 PDF + 离线交互 Web-Book + Obsidian 双链知识库。" }} />
               </p>
             </a>
-            <a href="https://psyverse.fun/pay?src=musk-codex&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer" className="block rounded-lg border border-mint-500/25 bg-ink-900/60 p-5 hover:border-mint-400 transition">
+            <a href="https://psyverse.fun/pay?sku=master&src=musk-codex&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer" className="block rounded-lg border border-mint-500/25 bg-ink-900/60 p-5 hover:border-mint-400 transition">
               <div className="font-mono text-[0.65rem] uppercase tracking-[0.2em] text-mint-400">
-                <T v={{ en: "PRODUCTION BUNDLE · $59 VS $1,739", zh: "生产源码合辑 · $59 对比 $1,739" }} />
+                <T v={{ en: "PRODUCTION BUNDLE · $59 VS $2,651", zh: "生产源码合辑 · $59 对比 $2,651" }} />
               </div>
               <div className="display mt-1 text-lg text-ghost-50">
-                <T v={{ en: "Sovereign AI Hub (83 Tools · 81 Kits) →", zh: "Sovereign AI Hub（83 工具 · 81 源码包）→" }} />
+                <T v={{ en: "Sovereign AI Hub (131 Tools · 129 Kits) →", zh: "Sovereign AI Hub（131 工具 · 129 源码包）→" }} />
               </div>
               <p className="mt-1 text-xs text-ghost-300">
-                <T v={{ en: "83 live Base USDC x402 APIs & MCP endpoints plus 81 self-hosted kits.", zh: "83 款在线 Base USDC x402 API & MCP 端点 + 81 套自托管源码包。" }} />
+                <T v={{ en: "131 live Base USDC x402 APIs & MCP endpoints plus 129 self-hosted kits.", zh: "131 款在线 Base USDC x402 API & MCP 端点 + 129 套自托管源码包。" }} />
               </p>
             </a>
           </div>
           <div className="mt-5 flex flex-wrap gap-6 font-mono text-xs text-ghost-400">
             <a href="https://sovereign-ai.psyverse.fun/?src=musk-codex" target="_blank" rel="noopener noreferrer" className="hover:text-signal-300">
-              <T v={{ en: "83 Live MCP/x402 Tools ↗", zh: "83 款在线 MCP/x402 工具 ↗" }} />
+              <T v={{ en: "131 Live MCP/x402 Tools ↗", zh: "131 款在线 MCP/x402 工具 ↗" }} />
             </a>
+            <a href="https://sovereign-ai.psyverse.fun/?tier=starter&src=musk-codex#bundle-checkout" target="_blank" rel="noopener noreferrer" className="hover:text-signal-300"><T v={{ en: "$9 Top-5 Starter Pack ↗", zh: "$9 核心 5 件套体验包 ↗" }} /></a>
             <a href="https://ai-for-money.psyverse.fun/?src=musk-codex" target="_blank" rel="noopener noreferrer" className="hover:text-signal-300">
               <T v={{ en: "AI for Money Playbooks ↗", zh: "AI 搞钱实战配方库 ↗" }} />
             </a>
